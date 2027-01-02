@@ -1,0 +1,18 @@
+# Local academic data - never commit
+data/
+*.sqlite3
+*.sqlite3-*
+downloads/
+.env
+.env.local
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Next.js (Phase 6)
+node_modules/
+.next/
+*.egg-info/
